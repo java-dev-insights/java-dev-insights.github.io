@@ -32,7 +32,7 @@ const SIDEBAR_BACKEND_JAVA = [
 			{ text: "JVM Architecture", link: PATHS.BACKEND_JAVA + "jvm/architecture" },
 			{ text: "JVM Memory Management", link: PATHS.BACKEND_JAVA + "jvm/memory-management" },
 			{ text: "Garbage Collection (GC)", link: PATHS.BACKEND_JAVA + "jvm/gc" },
-			{ text: "JVM Architecture One Page", link: PATHS.BACKEND_JAVA + "jvm-architecture" },
+			{ text: "GC Monitoring", link: PATHS.BACKEND_JAVA + "jvm/gc-monitoring" },
 		],
 	},
 	{
