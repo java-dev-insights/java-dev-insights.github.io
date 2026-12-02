@@ -1,5 +1,7 @@
 # Artificial Intelligence (AI)
 
+- FREE Claude Certification [official](https://www.linkedin.com/posts/ruben-hassid_claude-is-offering-13-ai-courses-certificates-share-7445684539307241472-Clng/)
+
 <YouTubeEmbed video-id="IauULFe1j-A" /><br/>
 
 <YouTubeEmbed video-id="kn6dxL53NkM" /><br/>

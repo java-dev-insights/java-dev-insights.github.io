@@ -85,10 +85,10 @@ $grid-breakpoints: (
 ## UI Utilities
 
 - Grid System
-- [Typography](https://getbootstrap.com/docs/5.1/content/typography){:target="\_blank"}
-- [Text](https://getbootstrap.com/docs/5.1/utilities/text/){:target="\_blank"}
-  - [text transform](https://getbootstrap.com/docs/5.1/utilities/text/#text-transform){:target="\_blank"}
-  - [vertical align](https://getbootstrap.com/docs/5.1/utilities/vertical-align/){:target="\_blank"}
+- [Typography](https://getbootstrap.com/docs/5.1/content/typography)
+- [Text](https://getbootstrap.com/docs/5.1/utilities/text/)
+  - [text transform](https://getbootstrap.com/docs/5.1/utilities/text/#text-transform)
+  - [vertical align](https://getbootstrap.com/docs/5.1/utilities/vertical-align/)
 - Positioning, spacing, sizing and alignment
 - colors
 - images

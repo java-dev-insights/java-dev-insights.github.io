@@ -13,7 +13,7 @@
   - [Hasicorp Nomad](nomad)
   - Openshift (RedHat)
   - Docker Swarm, etc…
-- [16 Best Container Orchestration Tools and Services](https://devopscube.com/docker-container-clustering-tools){:target=""_blank}
+- [16 Best Container Orchestration Tools and Services](https://devopscube.com/docker-container-clustering-tools)
 - **Monitoring & Observability** 📊
   - [ELK](elk)
   - [Grafana](grafana) and Metrics

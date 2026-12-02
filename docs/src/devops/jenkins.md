@@ -7,6 +7,10 @@
 Jenkins is an open source automation server.  
 It helps automate the parts of software development related to building, testing, and deploying.
 
+## localhost
+
+you can use docker-compose to runjenkins on local.
+
 ## get a property
 
 This happens because printenv shows environment variables, but in your build.gradle you are using System.getProperty('CI'), which reads Java system properties, not environment variables.

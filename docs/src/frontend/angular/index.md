@@ -133,8 +133,8 @@ ng test
 <OldImageComponent image-path='/angular/browser-development.png' />
 
 ## Folder Structure
-- [understanding folder structure](https://overflowjs.com/posts/Angular-8-Understanding-Directory-Structure-and-Creating-CRUD-App){:target="_blank"}
-- [Structure](https://www.c-sharpcorner.com/blogs/folder-structure-of-angular-5-project){:target="_blank"}
+- [understanding folder structure](https://overflowjs.com/posts/Angular-8-Understanding-Directory-Structure-and-Creating-CRUD-App)
+- [Structure](https://www.c-sharpcorner.com/blogs/folder-structure-of-angular-5-project)
 
 <OldImageComponent image-path='/angular/folder-structure.png' />
 
