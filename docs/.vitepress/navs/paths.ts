@@ -14,7 +14,7 @@ const enum PATH_ENUMS {
     INTERVIEW_INDEX = "/interview/",
     INTERVIEW_CODING = INTERVIEW_INDEX + "coding/",
     INTERVIEW_LLD = INTERVIEW_INDEX + "lld/",
-    SYSTEM_DESIGN_INDEX = "/system-design/",
+    SYSTEM_DESIGN_INDEX = INTERVIEW_INDEX + "/system-design/",
     HLD_CONCEPTS = INTERVIEW_INDEX + "hld-concepts/",
     HLD_INTERVIEW = INTERVIEW_INDEX + "hld/",
     INTERVIEW_CONCURRENCY = INTERVIEW_INDEX + "concurrency/",

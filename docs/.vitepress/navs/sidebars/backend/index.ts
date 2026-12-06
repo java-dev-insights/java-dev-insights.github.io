@@ -23,50 +23,50 @@ const SIDEBAR_DEFAULT_BACKEND = [
       {
         text: 'Testing',
         items: [
-          { text: 'JUnit', link: PATHS.BACKEND_INDEX+'junit' },
-          // { text: 'Mockito', link: PATHS.BACKEND_INDEX+'mockito' },
-          { text: 'Cucumber', link: PATHS.BACKEND_INDEX+'cucumber' },
+          { text: 'JUnit', link: PATHS.BACKEND_INDEX+'/test/junit' },
+          // { text: 'Mockito', link: PATHS.BACKEND_INDEX+'/test/mockito' },
+          { text: 'Cucumber', link: PATHS.BACKEND_INDEX+'/test/cucumber' },
         ]
       },
       {
         text: 'Libraries',
         items: [
-          { text: 'Object Mapper', link: PATHS.BACKEND_INDEX+'mapper' },
-          { text: 'Json', link: PATHS.BACKEND_INDEX+'json' },
-          { text: 'XML', link: PATHS.BACKEND_INDEX+'xml' },
-          { text: 'Lombok', link: PATHS.BACKEND_INDEX+'lombok' },
-          { text: 'Logger SLF4J', link: PATHS.BACKEND_INDEX+'logger' },
-          { text: 'Feign', link: PATHS.BACKEND_INDEX+'feign' },
+          { text: 'Object Mapper', link: PATHS.BACKEND_INDEX+'/libraries/mapper' },
+          { text: 'Json', link: PATHS.BACKEND_INDEX+'/libraries/json' },
+          { text: 'XML', link: PATHS.BACKEND_INDEX+'/libraries/xml' },
+          { text: 'Lombok', link: PATHS.BACKEND_INDEX+'/libraries/lombok' },
+          { text: 'Logger SLF4J', link: PATHS.BACKEND_INDEX+'/libraries/logger' },
+          { text: 'Feign', link: PATHS.BACKEND_INDEX+'/libraries/feign' },
         ]
       },
       {
         text: 'API',
         items: [
-          { text: 'Http', link: PATHS.BACKEND_INDEX+'http' },
-          { text: 'CORS', link: PATHS.BACKEND_INDEX+'cors' },
-          { text: 'REST', link: PATHS.BACKEND_INDEX+'rest' },
-          { text: 'OWASP', link: PATHS.BACKEND_INDEX+'owasp' },
+          { text: 'Http', link: PATHS.BACKEND_INDEX+'/api/http' },
+          { text: 'CORS', link: PATHS.BACKEND_INDEX+'/api/cors' },
+          { text: 'REST', link: PATHS.BACKEND_INDEX+'/api/rest' },
+          { text: 'OWASP', link: PATHS.BACKEND_INDEX+'/api/owasp' },
         ]
       },
       {
         text: 'Services',
         items: [
-          { text: 'WebServices', link: PATHS.BACKEND_INDEX+'webservices' },
-          { text: 'Microservices', link: PATHS.BACKEND_INDEX+'microservices' },
+          { text: 'WebServices', link: PATHS.BACKEND_INDEX+'/services/webservices' },
+          { text: 'Microservices', link: PATHS.BACKEND_INDEX+'/services/microservices' },
         ]
       },
       {
         text: 'API Docs',
         items: [
-          { text: 'Swagger', link: PATHS.BACKEND_INDEX+'swagger' },
-          { text: 'Open API', link: PATHS.BACKEND_INDEX+'openapi' },
+          { text: 'Swagger', link: PATHS.BACKEND_INDEX+'/api/swagger' },
+          { text: 'Open API', link: PATHS.BACKEND_INDEX+'/api/openapi' },
         ]
       },
       {
         text: 'Messaging',
         items: [
-          { text: 'Apache Kafka', link: PATHS.BACKEND_INDEX+'kafka' },
-          { text: 'Rabbit MQ', link: PATHS.BACKEND_INDEX+'rabbit-mq' },
+          { text: 'Apache Kafka', link: PATHS.BACKEND_INDEX+'/messaging/kafka' },
+          { text: 'Rabbit MQ', link: PATHS.BACKEND_INDEX+'/messaging/rabbit-mq' },
         ]
       },
     ]

@@ -106,7 +106,7 @@ git push origin master --tags
 
 ### How to manage multiple GitHub accounts on a single machine with SSH keys
 
-- [How to manage multiple GitHub accounts on a single machine with SSH keys]()
+- [How to manage multiple GitHub accounts on a single machine with SSH keys](https://gist.github.com/oanhnn/80a89405ab9023894df7?permalink_comment_id=6312847)
 
 ### Deleting your git commit history without removing repo on Github
 

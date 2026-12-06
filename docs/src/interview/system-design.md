@@ -3,6 +3,18 @@
 System design, software architecture, and distributed systems are often used interchangeably, but they represent distinct scales and focuses of engineering.  
 At a high level, Software Architecture defines the blueprint and structural boundaries, System Design translates those blueprints into a workable, deployable plan, and Distributed Systems act as the underlying computing infrastructure that makes your system highly scalable.
 
+::: details System design Course
+<YouTubeEmbed video-id="F2FmTdLtb_4" /><br/>
+<YouTubeEmbed video-id="m8Icp_Cid5o" /><br/>
+<YouTubeEmbed video-id="soTfFFIQQ8U" /><br/>
+<YouTubeEmbed video-id="C842vFY5kRo" /><br/>
+<YouTubeEmbed video-id="SE2KF-vxvS0" /><br/>
+<YouTubeEmbed video-id="Vnm-ycSfJx4" /><br/>
+<YouTubeEmbed video-id="TnoW2ZrzUWI" /><br/>
+<YouTubeEmbed video-id="iUU4O1sWtJA" /><br/>
+<YouTubeEmbed video-id="fhdPyoO6aXI" /><br/>
+<YouTubeEmbed video-id="DU8o-OTeoCc" /><br/>
+:::
 
 ::: details One to Million Users
 ![one-to-million](https://bytebytego.com/images/courses/system-design-interview/scale-from-zero-to-millions-of-users/figure-1-11-VI5Z74Q2.png)
