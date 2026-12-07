@@ -2,6 +2,7 @@ import { default as PATHS } from "../../paths";
 
 const SIDEBAR_DEFAULT_INTERVIEW = [
 	{ text: "Interview Landscape", link: PATHS.INTERVIEW_INDEX },
+	{ text: "References", link: PATHS.INTERVIEW_INDEX + "refs" },
 	{
 		text: "Coding & Concurrency",
 		items: [
@@ -32,14 +33,14 @@ const SIDEBAR_DEFAULT_INTERVIEW = [
 			{ text: "Salary Negotiations", link: PATHS.INTERVIEW_SALARY_NEGOTIATIONS },
 		],
 	},
-	{
-		text: 'Next Steps',
-		collapsed: true,
-		items: [
-			{ text: "References", link: PATHS.INTERVIEW_INDEX + "refs" },
-			{ text: "What's Next?", link: PATHS.INTERVIEW_INDEX + "whats-next" },
-		],
-	},
+	// {
+	// 	text: 'Next Steps',
+	// 	collapsed: true,
+	// 	items: [
+	// 		{ text: "References", link: PATHS.INTERVIEW_INDEX + "refs" },
+	// 		{ text: "What's Next?", link: PATHS.INTERVIEW_INDEX + "whats-next" },
+	// 	],
+	// },
 ];
 
 export default SIDEBAR_DEFAULT_INTERVIEW;
