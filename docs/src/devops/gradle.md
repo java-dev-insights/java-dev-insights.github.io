@@ -8,10 +8,10 @@ Gradle build scripts are written using a `Groovy` or `Kotlin` DSL.
 - Gradle excels at managing complex projects and offers features like build scans for performance analysis and a configuration cache for faster builds.  
 - Gradle's build scripts are written in Groovy or Kotlin DSL, allowing for highly customized build logic. 
 - Official
-  - [Documentation](https://docs.gradle.org/current/userguide/userguide.html){:target="_blank"}
-  - [YouTube](https://www.youtube.com/channel/UCvClhveoEjokKIuBAsSjEwQ){:target="_blank"}
-  - [multi-project](https://docs.gradle.org/current/userguide/multi_project_builds.html){:target="_blank"}
-- [gradle implementation vs compile](https://stackoverflow.com/questions/44493378/whats-the-difference-between-implementation-and-compile-in-gradle){:target="_blank"}
+  - [Documentation](https://docs.gradle.org/current/userguide/userguide.html){target="_blank"}
+  - [YouTube](https://www.youtube.com/channel/UCvClhveoEjokKIuBAsSjEwQ){target="_blank"}
+  - [multi-project](https://docs.gradle.org/current/userguide/multi_project_builds.html){target="_blank"}
+- [gradle implementation vs compile](https://stackoverflow.com/questions/44493378/whats-the-difference-between-implementation-and-compile-in-gradle){target="_blank"}
 
 ## Installation
 Gradle can be installed via various methods, including downloading binaries or using package managers like SDKMAN!

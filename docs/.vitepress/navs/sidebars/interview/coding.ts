@@ -5,6 +5,7 @@ const SIDEBAR_INTERVIEW_CODING_PATTERNS = PATHS.INTERVIEW_CODING + "patterns/";
 const SIDEBAR_INTERVIEW_CODING = [
 	{ text: "<-- Interview Landscape", link: PATHS.INTERVIEW_INDEX },
 	{ text: "Coding Interview", link: PATHS.INTERVIEW_CODING },
+	{ text: "References", link: PATHS.INTERVIEW_CODING + "refs" },
 	{
 		text: "Data Structures",
 		collapsed: false,
@@ -84,13 +85,13 @@ const SIDEBAR_INTERVIEW_CODING = [
 			{ text: "Dynamic Programming", link: SIDEBAR_INTERVIEW_CODING_PATTERNS + "dynamic-programming" },
 		],
 	},
-	{
-		text: "Next Steps",
-		items: [
-			{ text: "References", link: PATHS.INTERVIEW_CODING + "refs" },
-			{ text: "What's Next?", link: PATHS.INTERVIEW_CODING + "whats-next" },
-		],
-	},
+	// {
+	// 	text: "Next Steps",
+	// 	items: [
+	// 		{ text: "References", link: PATHS.INTERVIEW_CODING + "refs" },
+	// 		{ text: "What's Next?", link: PATHS.INTERVIEW_CODING + "whats-next" },
+	// 	],
+	// },
 ];
 
 export default SIDEBAR_INTERVIEW_CODING;

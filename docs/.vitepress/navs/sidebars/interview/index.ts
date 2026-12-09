@@ -13,10 +13,8 @@ const SIDEBAR_DEFAULT_INTERVIEW = [
 	{
 		text: "System Design",
 		items: [
-			{ text: "System Design", link: PATHS.SYSTEM_DESIGN_INDEX },
 			{ text: "LLD", link: PATHS.INTERVIEW_LLD },
-			{ text: "HLD (Concepts)", link: PATHS.HLD_CONCEPTS },
-			{ text: "HLD (Interview)", link: PATHS.HLD_INTERVIEW },
+			{ text: "HLD", link: PATHS.INTERVIEW_HLD },
 		],
 	},
 	{

@@ -10,6 +10,7 @@ import './style.css';
 import OldImageComponent from '../../components/OldImageComponent.vue';
 import ImageComponent from '../../components/ImageComponent.vue';
 import NotFound from '../../components/NotFound.vue';
+import MyYoutubeComponent from '../../components/MyYoutubeComponent.vue';
 import AsideElementComponent from '../../components/AsideElementComponent.vue';
 
 export default {
@@ -28,6 +29,7 @@ export default {
     app.component('YouTubeEmbed', YouTubeEmbed);
     app.component('ImageComponent', ImageComponent);
     app.component('OldImageComponent', OldImageComponent);
+    app.component('MyYoutubeComponent', MyYoutubeComponent);
     initComponent(app);
   }
 } satisfies Theme

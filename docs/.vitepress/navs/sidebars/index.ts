@@ -7,8 +7,7 @@ export { default as SIDEBAR_DEFAULT_DEVOPS } from './devops';
 export { default as SIDEBAR_DEFAULT_INTERVIEW } from './interview';
 export { default as SIDEBAR_INTERVIEW_CODING } from './interview/coding';
 export { default as SIDEBAR_INTERVIEW_LLD } from './interview/lld';
-export { default as SIDEBAR_HLD_INTERVIEW } from './interview/hld-interview';
-export { default as SIDEBAR_HLD_CONCEPTS } from './interview/hld-concepts';
+export { default as SIDEBAR_INTERVIEW_HLD } from './interview/hld';
 export { default as SIDEBAR_INTERVIEW_CONCURRENCY } from './interview/concurrency';
 // AI
 export { default as SIDEBAR_DEFAULT_AI } from './ai';

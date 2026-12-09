@@ -25,8 +25,7 @@ const TOP_NAVBAR = [
 				text: "System Design",
 				items: [
 					{ text: "LLD", link: PATHS.INTERVIEW_LLD },
-					{ text: "HLD Concepts", link: PATHS.HLD_CONCEPTS },
-					{ text: "HLD Interviews", link: PATHS.HLD_INTERVIEW },
+					{ text: "HLD", link: PATHS.INTERVIEW_HLD },
 				],
 			},
 			{ text: "Behavioral", link: PATHS.INTERVIEW_BEHAVIORAL },

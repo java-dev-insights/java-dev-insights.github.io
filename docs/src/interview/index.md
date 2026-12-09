@@ -17,6 +17,9 @@
   
 Think of building a housing complex. HLD is the site plan, where the towers, roads, water tanks, and power lines go. LLD is the detailed drawing of a single apartment, where each wall, socket, and pipe sits.
 
+System design, software architecture, and distributed systems are often used interchangeably, but they represent distinct scales and focuses of engineering.  
+At a high level, Software Architecture defines the blueprint and structural boundaries, System Design translates those blueprints into a workable, deployable plan, and Distributed Systems act as the underlying computing infrastructure that makes your system highly scalable.
+
 ## HLD Building Blocks
 
 When you design at the high level, you reason about:
