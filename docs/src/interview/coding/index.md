@@ -7,6 +7,9 @@
 
 ## Video Resources
 
+<MyYoutubeComponent video-id="ZE_YEn-okfk" title="AI Coding Mock Interview (with Senior FAANG Engineer)"/><br/>
+<MyYoutubeComponent video-id="A1kX8fJx53c" title="AI Coding Interview w/ Meta Staff Engineer"/><br/>
+
 <YouTubeEmbed video-id="RpLnQnurpLY" /><br/>
 
 <YouTubeEmbed video-id="lvO88XxNAzs" /><br/>

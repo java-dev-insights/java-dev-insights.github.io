@@ -26,6 +26,8 @@ It aims to break down the traditional silos between development and operations t
 
 ![CICD](https://www.pagerduty.com/wp-content/uploads/2020/11/6-essential-DevOps-roles_DevOps-1024x536.png)
 
+<MyYoutubeComponent video-id="ySw7u7Zn_P4" title="CICD in 27 mins"/><br/>
+
 ## Culture
 DevOps promotes a culture of collaboration, communication, and shared responsibility between development and operations teams. 
 

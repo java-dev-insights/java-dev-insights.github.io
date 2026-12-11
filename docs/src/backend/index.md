@@ -23,3 +23,5 @@ Back-end developers are responsible for building and maintaining these systems, 
 - Messaging - [Apache Kafka](kafka), [RabbitMQ](rabbit-mq), SQS
 - Security - [OWASP](owasp)
 - [Clean Code](clean-code)
+
+<MyYoutubeComponent video-id="jydYq7oAtD8" title="Software Testing Course – Playwright, E2E, and AI Agents"/><br/>

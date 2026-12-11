@@ -1,0 +1,64 @@
+# HLD Concepts
+
+## Concepts
+
+[Concepts](https://designgurus.substack.com/p/acid-vs-base-the-system-design-interview)
+<MyYoutubeComponent video-id="21Q3yxco4B8" title="HLD 15 Concepts"/><br/>
+<MyYoutubeComponent video-id="FxAom29OEKE" title="HLD Concepts"/><br/>
+<MyYoutubeComponent video-id="umdwWa2PP2I" title="30 Concepts"/><br/>
+<MyYoutubeComponent video-id="s9Qh9fWeOAk" title="30 Concepts (algomaster.io)"/><br/>
+<MyYoutubeComponent video-id="4RJ_GtoHhrs" title="HLD 100 Concepts (Part 1)"/><br/>
+<MyYoutubeComponent video-id="FD8eLBOBOvw" title="HLD 100 Concepts (Part 2)"/><br/>
+<YouTubeEmbed video-id="F2FmTdLtb_4" /><br/>
+<YouTubeEmbed video-id="C842vFY5kRo" /><br/>
+<YouTubeEmbed video-id="TnoW2ZrzUWI" /><br/>
+<YouTubeEmbed video-id="oYxTTirKY8M" /><br/>
+<MyYoutubeComponent video-id="SE2KF-vxvS0" title="HLD Concepts (KodeKloud)" /><br/>
+<MyYoutubeComponent video-id="soTfFFIQQ8U" title="3 hour Course on Concepts only" /><br/>
+<MyYoutubeComponent video-id="Vnm-ycSfJx4" title="5 hour Course on Concepts only" /><br/>
+
+::: details Concepts (images)
+![Top 12 Concepts](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjgNpA7dKlB5PFzVQ2BRBM0gAVLwCsuorr9WrsfGzPWA&s=10)
+:::
+
+## One to Million
+
+<MyYoutubeComponent video-id="E60Fs-DQQOg" title="1 to Million"/><br/>
+
+![one-to-million](https://bytebytego.com/images/courses/system-design-interview/scale-from-zero-to-millions-of-users/figure-1-11-VI5Z74Q2.png)
+
+![Building Blocks](https://miro.medium.com/v2/resize:fit:1400/0*V-3JqfRDm9HSp_gG.png)
+
+## Components
+
+::: details How Load Balancers Work?
+![how-load-balancers-work](https://substackcdn.com/image/fetch/$s_!vk6o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F03be3e59-2cf7-4276-bb2e-29125424dfc8_2360x2920.png)
+:::
+
+::: details Life of Redis Query
+![Life of Redis Query](https://substackcdn.com/image/fetch/$s_!fGFd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ffab5bc-5857-4544-8e25-2dbf795e6f85_3000x3900.png)
+:::
+
+<MyYoutubeComponent video-id="IgyU0iFIoqM" title="Data Structures for Big Data in Interviews - Bloom Filters, Count-Min Sketch, HyperLogLog"/><br/>
+
+## Patterns
+
+<MyYoutubeComponent video-id="Rd_2oviGqnA" title="8 Patterns to Pass Your System Design Interview"/><br/>
+<MyYoutubeComponent video-id="OiCeSzRkJIo" title="The Most Important Microservices Patterns You Should Know"/><br/>
+
+## Courses
+
+<MyYoutubeComponent video-id="PTJOECahJTc" title="System Design Interview Questions 2026 | MindMajix" /><br/>
+
+## Linux OS
+
+<MyYoutubeComponent video-id="V7Zcii8Syws" title="Linux Distros"/><br/>
+<MyYoutubeComponent video-id="qvjRcZcW8CY" title="Linux OS directory structure"/><br/>
+
+## Security
+
+<MyYoutubeComponent video-id="JmZznmi2JVY" title="Security (IAM) Ecosystem"/><br/>
+
+## Example
+
+<MyYoutubeComponent video-id="umdwWa2PP2I" title="example_ignore"/><br/>

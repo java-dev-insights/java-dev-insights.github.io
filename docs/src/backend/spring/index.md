@@ -134,3 +134,6 @@ Adds descriptive labels for monitoring/tracing purposes.
 - Self-invocation bypasses the proxy (calling this.method() internally won't apply @Transactional)
 - Class-level annotation applies as default to all methods; method-level overrides it
 
+<MyYoutubeComponent video-id="UVYkfc7t04E" title="Stream Source: Streaming in Java with Virtual Threads"/><br/>
+<MyYoutubeComponent video-id="gh7i3FKmubk" title="
+RestTemplate Is Deprecated. Here's How to Upgrade Your App (Spring Boot 4.2)"/><br/>

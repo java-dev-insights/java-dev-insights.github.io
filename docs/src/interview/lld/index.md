@@ -1,6 +1,8 @@
 # LLD Interview
 
 <YouTubeEmbed video-id="uq58YNrxV5E" /><br/>
+<MyYoutubeComponent video-id="9UI4ikKP3Ws" title="LLD - Design Connect Four"/><br/>
+<MyYoutubeComponent video-id="7y0KWxaUn-E" title="LLD - Design Rate Limiter"/><br/>
 
 - OOP - Object-Oriented Programming
   - The 4 Pillars of OOP

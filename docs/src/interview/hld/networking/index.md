@@ -1,0 +1,11 @@
+# Networking Essentials
+
+<br/>
+<MyYoutubeComponent video-id="bdeV_TjNfFA" title="Networking Concepts"/><br/>
+<MyYoutubeComponent video-id="5SeEvvnYgCo" title="Ports"/><br/>
+<MyYoutubeComponent video-id="4I2AZ1by_sY" title="Network Protocols"/><br/>
+<MyYoutubeComponent video-id="Q7IxCEvXGvc" title="How SSH works?"/><br/>
+<MyYoutubeComponent video-id="pjU7WoH7Jow" title="Network Security Explained: Ports, Firewalls, TCP & HTTPS"/><br/>
+<MyYoutubeComponent video-id="HzjYchOrqwk" title="HTTPS vs SSL vs TLS: The Difference in 10 Minutes"/><br/>
+<MyYoutubeComponent video-id="2JYT5f2isg4" title="Full HTTP Networking Course – Fetch and REST APIs in JavaScript"/><br/>
+

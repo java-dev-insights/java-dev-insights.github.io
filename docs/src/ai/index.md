@@ -8,6 +8,13 @@
 
 <YouTubeEmbed video-id="kn6dxL53NkM" /><br/>
 
+<MyYoutubeComponent video-id="SAh7b2L2lvA" title="AI and LLM Fundamentals for Java Developers Full Course (5.5 Hours)"/><br/>
+<MyYoutubeComponent video-id="ySw7u7Zn_P4" title="CICD in 27 mins"/><br/>
+<MyYoutubeComponent video-id="Ll1kkvVzPHo" title="AI evals"/><br/>
+<MyYoutubeComponent video-id="gx4J9WvG1cY" title="Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 9 - Trending Topics"/><br/>
+<MyYoutubeComponent video-id="swvzKSOEluc" title="RAG Crash Course for Beginners"/><br/>
+<MyYoutubeComponent video-id="jGg_1h0qzaM" title="LangGraph Complete Course for Beginners – Complex AI Agents with Python"/><br/>
+
 - Skills Plan : [AI Agents](skills/ai-agents) and [Agentic AI](skills/agentic-ai)
 
 Local LLMs

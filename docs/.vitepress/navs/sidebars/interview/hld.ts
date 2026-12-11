@@ -1,16 +1,19 @@
 import { default as PATHS } from "../../paths";
 
 const HLD_DISTRIBUTED_SYSTEMS = PATHS.INTERVIEW_HLD + "distributed-systems/";
+const HLD_CASE_STUDIES = PATHS.INTERVIEW_HLD + "faqs/";
 
 const SIDEBAR_INTERVIEW_HLD = [
 	{ text: "<-- Interview Landscape", link: PATHS.INTERVIEW_INDEX },
 	{ text: "HLD", link: PATHS.INTERVIEW_HLD },
 	{ text: "References", link: PATHS.INTERVIEW_HLD + "refs" },
+	{ text: "Master Design Template", link: PATHS.INTERVIEW_HLD + "master-template" },
+	{ text: "Concepts", link: PATHS.INTERVIEW_HLD + "concepts" },
 	{
 		text: "Concepts",
-		collapsed: false,
+		collapsed: true,
 		items: [
-            { text: "Overview", link: PATHS.INTERVIEW_HLD + "concepts/" },
+			{ text: "Overview", link: PATHS.INTERVIEW_HLD + "concepts/" },
 			{ text: "One to Million", link: PATHS.INTERVIEW_HLD + "concepts/one-to-million" },
 			{ text: "CAP Theorem", link: PATHS.INTERVIEW_HLD + "concepts/cap-theorem" },
 			{ text: "Consistency Models", link: PATHS.INTERVIEW_HLD + "concepts/consistency-models" },
@@ -20,7 +23,6 @@ const SIDEBAR_INTERVIEW_HLD = [
 			{ text: "Message Queues", link: "message-queues" },
 			{ text: "Pub/Sub Systems", link: "pub-sub-systems" },
 			{ text: "Distributed Systems", link: "distributed-systems" },
-			{ text: "Master Design Template", link: "master-template" },
 			{ text: "Back envelop Estimation", link: "back-envelope-estimation" },
 			{ text: "Trade Offs", link: "trade-offs" },
 			{ text: "CAP Theorem", link: "cap-theorem" },
@@ -30,11 +32,23 @@ const SIDEBAR_INTERVIEW_HLD = [
 			{ text: "Database Sharding", link: "database-sharding" },
 			{ text: "Message Queues", link: "message-queues" },
 			{ text: "Pub/Sub Systems", link: "pub-sub-systems" },
-			{ text: "Distributed Systems", link: "distributed-systems" },
 		],
 	},
-    { text: "Networks", link: PATHS.INTERVIEW_HLD+"networks" },
-    { text: "API Design", link: PATHS.INTERVIEW_HLD+"api" },
+	{ text: "Interview framework", collapsed: true, items: [] },
+	{ text: "Architecture foundations", collapsed: true, items: [] },
+	{ text: "Monolithic Architecture", collapsed: true, items: [] },
+	{ text: "Networking", collapsed: true, items: [
+		{ text: "Overview", link: PATHS.INTERVIEW_HLD + "networking/" },
+	] },
+	{ text: "Scalability & Performance", collapsed: true, items: [] },
+	{ text: "Database Design", collapsed: true, items: [
+		{ text: "Overview", link: PATHS.INTERVIEW_HLD + "database-design/" },
+	] },
+	{ text: "API Design", collapsed: true, items: [
+		{ text: "Overview", link: PATHS.INTERVIEW_HLD + "api-design/" },
+	] },
+	{ text: "Asynchronous processing and messaging", collapsed: true, items: [] },
+	{ text: "Distributed Systems", collapsed: true, items: [] },
 	{
 		text: "Distributed Systems",
 		collapsed: true,
@@ -51,25 +65,76 @@ const SIDEBAR_INTERVIEW_HLD = [
 			{ text: "Distributed Systems", link: HLD_DISTRIBUTED_SYSTEMS + "distributed-systems" },
 		],
 	},
+	{ text: "Architecture patterns", collapsed: true, items: [
+		{ text: "Structural patterns", collapsed: true, items: [] },
+		{ text: "Behavioural & Resilience Patterns", collapsed: true, items: [] },
+	] },
+	{ text: "Architecture Anti-Patterns", collapsed: true, items: [
+		{ text: "Common Anti-Patterns", collapsed: true, items: [] },
+	{ text: "Failure-mode anti-patterns", collapsed: true, items: [] },
+	] },
+	{ text: "Cryptography & Security", collapsed: true, items: [] },
 	{
-		text: "FAQs - HLD",
+		text: "Case Studies 🔥",
 		collapsed: false,
 		items: [
-			{ text: "Faqs", link: "faqs/" },
-			{ text: "Core Infra & Platforms", collapsed: false, items: [{ text: "Rate Limiting", link: "rate-limiting" }] },
-
-			{ text: "Content & Social Media", collapsed: false, items: [] },
-			{ text: "E-Commerce, Mobility & Logistics", collapsed: false, items: [] },
+			{ text: "FAQs", link: HLD_CASE_STUDIES },
 			{
-				text: "Productivity & Content Management",
-				collapsed: false,
+				text: "Core Infra & Platforms",
+				collapsed: true,
 				items: [
-					{ text: "URL Shortening", link: "url-shortening" },
-					{ text: "URL Shortening", link: "url-shortening" },
+					{ text: "Rate Limiting", link: HLD_CASE_STUDIES + "infra/rate-limiting" },
+					{ text: "Distributed ID Generator", link: HLD_CASE_STUDIES + "infra/distributed-id-generator" },
+					{ text: "Notification Service", link: HLD_CASE_STUDIES + "infra/notification-service" },
+					{ text: "Metrics & Monitoring", link: HLD_CASE_STUDIES + "infra/metrics-monitoring" },
+					{ text: "Distributed Caching", link: HLD_CASE_STUDIES + "infra/distributed-caching" },
+					{ text: "Webhook Delivery", link: HLD_CASE_STUDIES + "infra/webhook-delivery" },
+					{ text: "Search Autocomplete", link: HLD_CASE_STUDIES + "infra/search-autocomplete" },
+					{ text: "Distributed Job Scheduler", link: HLD_CASE_STUDIES + "infra/distributed-job-scheduler" },
 				],
 			},
-			{ text: "Financial Systems", collapsed: false, items: [] },
-			{ text: "Notification System", link: "notification-system" },
+			{
+				text: "Content & Social Media",
+				collapsed: true,
+				items: [
+					{ text: "Content Streaming", link: HLD_CASE_STUDIES + "social/content-streaming" },
+					{ text: "Social Media Feed", link: HLD_CASE_STUDIES + "social/social-media-feed" },
+					{ text: "Chat Application", link: HLD_CASE_STUDIES + "social/chat-application" },
+					{ text: "Live Streaming System", link: HLD_CASE_STUDIES + "social/live-streaming-system" },
+					{ text: "Ad-Click Aggregator", link: HLD_CASE_STUDIES + "social/ad-click-aggregator" },
+				],
+			},
+			{
+				text: "E-Commerce, Mobility & Logistics",
+				collapsed: true,
+				items: [
+					{ text: "E-Commerce Platform", link: HLD_CASE_STUDIES + "commerce/e-commerce-platform" },
+					{ text: "Ride Booking System", link: HLD_CASE_STUDIES + "commerce/ride-booking-system" },
+					{ text: "Food Delivery System", link: HLD_CASE_STUDIES + "commerce/food-delivery-system" },
+					{ text: "Ticket Booking System", link: HLD_CASE_STUDIES + "commerce/ticket-booking-system" },
+				],
+			},
+			{
+				text: "Productivity & Content Management",
+				collapsed: true,
+				items: [
+					{ text: "URL Shortening", link: HLD_CASE_STUDIES + "productivity/url-shortening" },
+					{ text: "Web Crawler", link: HLD_CASE_STUDIES + "productivity/web-crawler" },
+					{ text: "Cloud File Storage", link: HLD_CASE_STUDIES + "productivity/cloud-file-storage" },
+					{ text: "Collab Docs Editor", link: HLD_CASE_STUDIES + "productivity/collab-docs-editor" },
+				],
+			},
+			{
+				text: "Financial Systems",
+				collapsed: true,
+				items: [
+					{ text: "Digital Wallet", link: HLD_CASE_STUDIES + "financial/digital-wallet" },
+					{ text: "Payment Gateway", link: HLD_CASE_STUDIES + "financial/payment-gateway" },
+					{ text: "Trading System", link: HLD_CASE_STUDIES + "financial/trading-system" },
+					{ text: "Fraud Detection", link: HLD_CASE_STUDIES + "financial/fraud-detection" },
+					{ text: "Risk Management", link: HLD_CASE_STUDIES + "financial/risk-management" },
+				],
+			},
 		],
 	},
 ];
