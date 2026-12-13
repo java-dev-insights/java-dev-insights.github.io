@@ -2,6 +2,7 @@
 
 ::: details References {open}
 - [Glasgow Companies](gla)
+- [Plan](plan)
 :::
 
 ## Coding

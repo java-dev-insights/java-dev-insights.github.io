@@ -16,7 +16,9 @@
 - Youtube Channels/courses
   - [MIT 6.824: Distributed Systems](https://www.youtube.com/watch?v=cQP8WApzIQQ&list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB)
   - Klepmann (Book Writer) - [Distributed Systems](https://www.youtube.com/watch?v=UEAMfLPZZhE&list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB)
-  - [Hello Interview Playlists](https://www.youtube.com/@hello_interview/playlists)
+  - Playlists
+    - [Hello Interview Playlists](https://www.youtube.com/@hello_interview/playlists)
+    - [Software Architecture Monday (by Mark Richards)](https://www.youtube.com/watch?v=3bxAm3XIFmk&list=PLdsOZAx8I5umhnn5LLTNJbFgwA3xbycar&index=227)
 - [System Design in a Hurry](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction){target="_blank"}
 - algomaster : [HLD Interview](https://algomaster.io/learn/system-design-interviews/introduction){target="_blank"} and [HLD Fundamental](https://algomaster.io/learn/system-design/course-introduction)
 - [bytebytego](https://bytebytego.com/courses/system-design-interview/scale-from-zero-to-millions-of-users){target="_blank"}

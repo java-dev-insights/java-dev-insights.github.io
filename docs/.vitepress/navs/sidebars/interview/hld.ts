@@ -6,9 +6,16 @@ const HLD_CASE_STUDIES = PATHS.INTERVIEW_HLD + "faqs/";
 const SIDEBAR_INTERVIEW_HLD = [
 	{ text: "<-- Interview Landscape", link: PATHS.INTERVIEW_INDEX },
 	{ text: "HLD", link: PATHS.INTERVIEW_HLD },
-	{ text: "References", link: PATHS.INTERVIEW_HLD + "refs" },
-	{ text: "Master Design Template", link: PATHS.INTERVIEW_HLD + "master-template" },
-	{ text: "Concepts", link: PATHS.INTERVIEW_HLD + "concepts" },
+	{ text: "Dump", link: PATHS.INTERVIEW_HLD + "concepts" },
+	{
+		text: "Next Steps",
+		collapsed: true,
+		items: [
+			{ text: "References", link: PATHS.INTERVIEW_HLD + "refs" },
+			{ text: "Study Plan", link: PATHS.INTERVIEW_HLD + "plan" },
+			{ text: "Master Design Template", link: PATHS.INTERVIEW_HLD + "master-template" },
+		],
+	},
 	{
 		text: "Concepts",
 		collapsed: true,

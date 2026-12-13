@@ -1,8 +1,11 @@
 # HLD Concepts
 
+<MyYoutubeComponent video-id="_50lIssVW7E" title="Non-Functional Requirements in System Design Explained"/><br/>
+
 ## Concepts
 
 [Concepts](https://designgurus.substack.com/p/acid-vs-base-the-system-design-interview)
+<MyYoutubeComponent video-id="yJ5eEEd808Y" title="The Only System Design Cheatsheet You'll Ever Need | By Microsoft SDE"/><br/>
 <MyYoutubeComponent video-id="21Q3yxco4B8" title="HLD 15 Concepts"/><br/>
 <MyYoutubeComponent video-id="FxAom29OEKE" title="HLD Concepts"/><br/>
 <MyYoutubeComponent video-id="umdwWa2PP2I" title="30 Concepts"/><br/>
@@ -16,6 +19,7 @@
 <MyYoutubeComponent video-id="SE2KF-vxvS0" title="HLD Concepts (KodeKloud)" /><br/>
 <MyYoutubeComponent video-id="soTfFFIQQ8U" title="3 hour Course on Concepts only" /><br/>
 <MyYoutubeComponent video-id="Vnm-ycSfJx4" title="5 hour Course on Concepts only" /><br/>
+<MyYoutubeComponent video-id="wC3t3so2QIQ" title="Stateless vs Stateful Backend: Art of Scaling Your Backend"/><br/>
 
 ::: details Concepts (images)
 ![Top 12 Concepts](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjgNpA7dKlB5PFzVQ2BRBM0gAVLwCsuorr9WrsfGzPWA&s=10)
@@ -24,6 +28,7 @@
 ## One to Million
 
 <MyYoutubeComponent video-id="E60Fs-DQQOg" title="1 to Million"/><br/>
+<MyYoutubeComponent video-id="79GIGeDA8_k" title="10,000 Users Hit One Server and It Dies. Here's What Actually Fixes It."/><br/>
 
 ![one-to-million](https://bytebytego.com/images/courses/system-design-interview/scale-from-zero-to-millions-of-users/figure-1-11-VI5Z74Q2.png)
 
@@ -45,6 +50,8 @@
 
 <MyYoutubeComponent video-id="Rd_2oviGqnA" title="8 Patterns to Pass Your System Design Interview"/><br/>
 <MyYoutubeComponent video-id="OiCeSzRkJIo" title="The Most Important Microservices Patterns You Should Know"/><br/>
+<MyYoutubeComponent video-id="blMWTUVX43U" title="System Design Was HARD Until I Learned These 10 Patterns"/><br/>
+<MyYoutubeComponent video-id="Jl-LwtXghcE" title="Consistent Hashing for System Design Interviews, Explained With Animations"/><br/>
 
 ## Courses
 
@@ -53,11 +60,14 @@
 ## Linux OS
 
 <MyYoutubeComponent video-id="V7Zcii8Syws" title="Linux Distros"/><br/>
+<MyYoutubeComponent video-id="4ZRPWvjnA3Y" title="I Wish Someone Explained Linux to Me Like This"/><br/>
 <MyYoutubeComponent video-id="qvjRcZcW8CY" title="Linux OS directory structure"/><br/>
 
 ## Security
 
 <MyYoutubeComponent video-id="JmZznmi2JVY" title="Security (IAM) Ecosystem"/><br/>
+<MyYoutubeComponent video-id="Zo4VpTSelUE" title="7 Authentication Concepts Every Senior Developer Should Know"/><br/>
+<MyYoutubeComponent video-id="7Nn7q5G11jk" title="Stop Storing JWTs in localStorage (Do This Instead)"/><br/>
 
 ## Example
 

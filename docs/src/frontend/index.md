@@ -9,3 +9,5 @@
 - [Vue Test Utils](https://test-utils.vuejs.org/guide)
 
 <YouTubeEmbed video-id="9-r0RuX0pqk" /><br/>
+<MyYoutubeComponent video-id="RoBatJ9LCbc" title="Give Me 1 Hour, I'll Make React Click Forever"/><br/>
+<MyYoutubeComponent video-id="idvilW1USLs" title="The Entire TypeScript Ecosystem Explained (A Beginner’s Guide)"/><br/>

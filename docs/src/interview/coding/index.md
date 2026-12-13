@@ -7,9 +7,6 @@
 
 ## Video Resources
 
-<MyYoutubeComponent video-id="ZE_YEn-okfk" title="AI Coding Mock Interview (with Senior FAANG Engineer)"/><br/>
-<MyYoutubeComponent video-id="A1kX8fJx53c" title="AI Coding Interview w/ Meta Staff Engineer"/><br/>
-
 <YouTubeEmbed video-id="RpLnQnurpLY" /><br/>
 
 <YouTubeEmbed video-id="lvO88XxNAzs" /><br/>
@@ -22,3 +19,10 @@
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*MAWv3rNP_xVPYswfhbLMSw.png)
 
 ![](https://media.licdn.com/dms/image/v2/D5622AQEmecCboR8ZVQ/feedshare-shrink_1280/B56Z7rDBYqGgAM-/0/1782059898675?e=2147483647&v=beta&t=0XD4Ad5lWqndIbWhtH7hAFTKjhUxdvQA98NS0iNsirE)
+
+## AI Coding Interview Rounds
+
+<MyYoutubeComponent video-id="2uC0Tkxj4SQ" title="AI Coding Interviews at Big Tech: What To Do and What NOT"/><br/>
+<MyYoutubeComponent video-id="_ACahu4edwY" title="Mock Meta AI Coding Interview with Apple Software Engineer"/><br/>
+<MyYoutubeComponent video-id="ZE_YEn-okfk" title="AI Coding Mock Interview (with Senior FAANG Engineer)"/><br/>
+<MyYoutubeComponent video-id="A1kX8fJx53c" title="AI Coding Interview w/ Meta Staff Engineer"/><br/>

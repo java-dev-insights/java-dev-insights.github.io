@@ -1,5 +1,12 @@
 # 🛠️ DevOps & CI/CD Tools
 
+<MyYoutubeComponent video-id="h3St8AXYwCs" title="How Docker, Kubernetes, Redis, Kafka & Prometheus Fit Together in One Application"/><br/>
+<MyYoutubeComponent video-id="Zvc5QkrWgAU" title="Docker vs Podman Explained: Do We Still Need Docker?"/><br/>
+<MyYoutubeComponent video-id="d83eSnlJlNc" title="What is Kubernetes Ingress in just 4 minutes"/><br/>
+<MyYoutubeComponent video-id="s_o8dwzRlu4" title="Kubernetes Crash Course for Absolute Beginners [NEW]"/><br/>
+<MyYoutubeComponent video-id="AknbizcLq4w" title="CI/CD Explained: The DevOps Skill That Makes You 10x More Valuable"/><br/>
+<MyYoutubeComponent video-id="PfjVXb-YXbQ" title="Mastering DevOps Fundamentals: A Complete Beginner's Guide | KodeKloud"/><br/>
+
 - Version Control and Build Tools
   - [Git](git) - version control system
   - [Gradle](gradle), Maven

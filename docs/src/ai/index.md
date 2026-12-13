@@ -4,9 +4,15 @@
 
 > backend developer vs AI engineer
 
+<MyYoutubeComponent video-id="1Le2yeng2q0" title="MCP vs RAG vs AI Agents: How They Work Together? | MindMajix"/><br/>
+<MyYoutubeComponent video-id="fv-q2i-hTis" title="12 AI Concepts To Be Irreplaceable in 2027 (Mid to Senior)"/><br/>
+<MyYoutubeComponent video-id="umdwWa2PP2I" title="example_ignore"/><br/>
 <YouTubeEmbed video-id="IauULFe1j-A" /><br/>
 
 <YouTubeEmbed video-id="kn6dxL53NkM" /><br/>
+
+<MyYoutubeComponent video-id="ZaPbP9DwBOE" title="Don't learn AI Agents without Learning these Fundamentals"/><br/>
+<MyYoutubeComponent video-id="wlpBCazAY9Q" title="AI-Assisted Coding Tutorial – OpenClaw, GitHub Copilot, Claude Code, CodeRabbit, Gemini CLI"/><br/>
 
 <MyYoutubeComponent video-id="SAh7b2L2lvA" title="AI and LLM Fundamentals for Java Developers Full Course (5.5 Hours)"/><br/>
 <MyYoutubeComponent video-id="ySw7u7Zn_P4" title="CICD in 27 mins"/><br/>
@@ -14,6 +20,9 @@
 <MyYoutubeComponent video-id="gx4J9WvG1cY" title="Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 9 - Trending Topics"/><br/>
 <MyYoutubeComponent video-id="swvzKSOEluc" title="RAG Crash Course for Beginners"/><br/>
 <MyYoutubeComponent video-id="jGg_1h0qzaM" title="LangGraph Complete Course for Beginners – Complex AI Agents with Python"/><br/>
+<MyYoutubeComponent video-id="hVRjUvjDQwE" title="Claude Code & Claude AI Full Course 2026 (No Coding Needed)"/><br/>
+<MyYoutubeComponent video-id="u2QqWkMv3Lg" title="Claude Code Full Course 2026 | How Senior Engineers Actually Build with AI"/><br/>
+
 
 - Skills Plan : [AI Agents](skills/ai-agents) and [Agentic AI](skills/agentic-ai)
 
