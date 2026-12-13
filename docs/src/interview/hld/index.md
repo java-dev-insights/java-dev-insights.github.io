@@ -250,3 +250,20 @@ At 15 YOE, view these through an enterprise Java lens: scaling Spring Boot micro
 - Six full mock interviews, each reviewed afterwards
 - three mocks in a row where a reviewer says they would pass you.
 :::
+
+## Edge Cases
+
+- cache : goes down? stampede?
+- kafka/message queue : unavailable
+- duplicate messages
+- idempotency
+- Primary DB goes down? add new column with zero down time?
+- handle replication lag
+- avoid hot partitions/shards
+- one key/user becomes extremely hot - famous person posts / celebrity problem
+- retries without duplicate writes
+- maintain ordering in distributes systems
+- partial failure across services
+- migrate data while system is live
+- handle millions of websocket connections
+- what changes when traffic suddenly becomes 10x - Black friday sale scenario

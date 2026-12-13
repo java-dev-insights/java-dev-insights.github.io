@@ -29,7 +29,22 @@ export default defineConfig({
     socialLinks: [
       { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
     ],
-    search: { provider: 'local' },
+    search: { 
+      provider: 'local',
+      options: {
+        async _render(src, env, md) {
+          const html = await md.renderAsync(src, env)
+          
+          // Preserve default frontmatter exclusion behavior
+          if (env.frontmatter?.search === false) return ''
+          
+          // Exclude all pages inside a specific folder
+          if (env.relativePath.startsWith('exp/')) return ''
+          
+          return html
+        }
+      }
+    },
 		// TODO: Agolia AI search
     outline: {
       level: [2, 3], // Only displays level-2 headings (H2)

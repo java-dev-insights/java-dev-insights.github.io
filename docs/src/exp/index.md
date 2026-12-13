@@ -1,10 +1,6 @@
 # Summary of Past 5 years at work
 
 - [My User Stories](html) using STAR-L method for ticket I have worked on
-- [Roles](roles)
-- [Linked In](linkedin) - summary
-- [Appraisals](appraisals) Tech stack updated
-- [To Do list](todo)
 
 ## Summary: Amazon Leadership Principles Coverage
 

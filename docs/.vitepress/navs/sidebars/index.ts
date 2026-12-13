@@ -13,3 +13,5 @@ export { default as SIDEBAR_INTERVIEW_CONCURRENCY } from './interview/concurrenc
 export { default as SIDEBAR_DEFAULT_AI } from './ai';
 // Misc
 export { default as SIDEBAR_DEFAULT_MISC } from './misc';
+// Experience
+export { default as SIDEBAR_EXP } from './exp';

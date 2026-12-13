@@ -27,6 +27,8 @@ const enum PATH_ENUMS {
     MISC_INDEX = "/misc/",
     MISC_REFS = MISC_INDEX+"refs/",
     MISC_JEKYLL = MISC_INDEX+"jekyll",
+    // Experience
+    EXP = "/exp/",
 }
 
 export default PATH_ENUMS;
