@@ -10,6 +10,8 @@
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20260603161246479715/aaa.webp)
 
+<MyYoutubeComponent video-id="e9lnsKot_SQ" title="How Git Works: Explained in 4 Minutes"/><br/>
+
 ## Setup using git bash
 
 - [Adding an existing project to GitHub using the command line](https://docs.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line)

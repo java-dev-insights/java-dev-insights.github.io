@@ -1,22 +1,36 @@
 # Spring Framework Page
 
-Spring is a java framework that makes programming Java quicker, easier, and safer for everybody. Spring’s focus on speed, simplicity, and productivity.  
-  
-Official site [here](https://spring.io/why-spring){target="_blank"} with available [projects](https://spring.io/projects){target="_blank"}
-
-
-Spring is a java framework that makes programming Java quicker, easier, and safer for everybody. Spring’s focus on speed, simplicity, and productivity.  
-  
-Official site [here](https://spring.io/why-spring){target="_blank"} with available [projects](https://spring.io/projects){target="_blank"}
+Spring is a java framework that makes programming Java quicker, easier, and safer for everybody. Spring’s focus on speed, simplicity, and productivity.
 
 - [Spring Core](./core)
 - [Spring data](./data)
 - [Spring Security](./security)
 - [Spring AI](./ai)
+- [References](refs)
 
+::: details How gradle puts things in the classpath for spring application?
 
-## Questions
-- How gradle puts things in the classpath for spring application?
+compileClasspath and runtimeClasspath
+
+| **Configuration**    | **compiletime**   | **runtime**       | **Typical Spring use**                                                               |
+| -------------------- | ----------------- | ----------------- | ------------------------------------------------------------------------------------ |
+| `implementation`     | Yes               | Yes               | Starters like `spring-boot-starter-web`                                              |
+| `compileOnly`        | Yes               | No                | Annotation helpers such as Lombok                                                    |
+| `runtimeOnly`        | No                | Yes               | JDBC drivers (e.g., PostgreSQL) needed only when running                             |
+| `developmentOnly`    | No                | Yes               | `spring-boot-devtools` during local runs; excluded from `productionRuntimeClasspath` |
+| `testImplementation` | Test compile only | Test runtime only | `spring-boot-starter-test`                                                           |
+
+```sh
+./gradlew dependencies --configuration runtimeClasspath
+./gradlew dependencies --configuration compileClasspath
+```
+
+:::
+
+<MyYoutubeComponent video-id="S3zLNSg8vb0" title="Amazon Ergo + Spring AI youtube 4k"/><br/>
+<MyYoutubeComponent video-id="ABEEqNEGc7w" title="Spring Boot 4 Crash Course"/><br/>
+<MyYoutubeComponent video-id="gh7i3FKmubk" title="RestTemplate Is Deprecated. Here's How to Upgrade Your App (Spring Boot 4.2)"/><br/>
+<MyYoutubeComponent video-id="Qmq0z5vYQFc" title="Every App Should Have an MCP Server (How to in Spring AI)"/><br/>
 
 
 ## servlet vs reactive
@@ -52,28 +66,28 @@ How It Works
 
 Controls how transactions relate to each other.
 
-|Value              | Behavior  |
-|-----              |-----      |
-|REQUIRED (default) | Join existing tx or create new one    |
-|SUPPORTS           | Join existing tx; run without tx if none exists   |
-|MANDATORY          | Must join existing tx; throws if none exists      |
-|REQUIRES_NEW       | Always create new tx; suspend existing one        |
-|NOT_SUPPORTED      | Always run without tx; suspend existing one       |
-|NEVER              | Must run without tx; throws if one exists         |
-|NESTED             | Run in nested tx (savepoint); falls back to REQUIRED if unsupported   |
+| Value              | Behavior                                                            |
+| ------------------ | ------------------------------------------------------------------- |
+| REQUIRED (default) | Join existing tx or create new one                                  |
+| SUPPORTS           | Join existing tx; run without tx if none exists                     |
+| MANDATORY          | Must join existing tx; throws if none exists                        |
+| REQUIRES_NEW       | Always create new tx; suspend existing one                          |
+| NOT_SUPPORTED      | Always run without tx; suspend existing one                         |
+| NEVER              | Must run without tx; throws if one exists                           |
+| NESTED             | Run in nested tx (savepoint); falls back to REQUIRED if unsupported |
 
 In your code: SUPPORTS means the autoreload processor joins a tx if one exists, but works fine without one — suitable for a background job.
 
 ### isolation
 Controls visibility of data between concurrent transactions.
 
-|Value              | Behavior                      |
-|-----              |------                         |
-|DEFAULT (default)  | Use DB default                |
-|READ_UNCOMMITTED   | Can read uncommitted changes (dirty reads allowed)    |
-|READ_COMMITTED     | Only reads committed changes                          |
-|REPEATABLE_READ    | Same row reads return same data within tx             |
-|SERIALIZABLE       | Full isolation; transactions execute serially         |
+| Value             | Behavior                                           |
+| ----------------- | -------------------------------------------------- |
+| DEFAULT (default) | Use DB default                                     |
+| READ_UNCOMMITTED  | Can read uncommitted changes (dirty reads allowed) |
+| READ_COMMITTED    | Only reads committed changes                       |
+| REPEATABLE_READ   | Same row reads return same data within tx          |
+| SERIALIZABLE      | Full isolation; transactions execute serially      |
 
 ### timeout
 - Max seconds before transaction is rolled back automatically.
@@ -95,15 +109,15 @@ Specifies which PlatformTransactionManager bean to use (useful in multi-datasour
  
 Built-in PlatformTransactionManager Implementations
 
-|Transaction Manager                | Use Case                                              |
-|------                             |------                                                 |
-|DataSourceTransactionManager       |Plain JDBC / MyBatis                                   |
-|JpaTransactionManager              |JPA / Hibernate                                        |
-|JtaTransactionManager              |Distributed/XA transactions (multiple datasources)     |
-|HibernateTransactionManager        |Native Hibernate (without JPA)                         |
-|R2dbcTransactionManager            |Reactive R2DBC                                         |
-|KafkaTransactionManager            |Kafka transactions                                     |
-|MongoTransactionManager            |MongoDB transactions                                   |
+| Transaction Manager          | Use Case                                           |
+| ---------------------------- | -------------------------------------------------- |
+| DataSourceTransactionManager | Plain JDBC / MyBatis                               |
+| JpaTransactionManager        | JPA / Hibernate                                    |
+| JtaTransactionManager        | Distributed/XA transactions (multiple datasources) |
+| HibernateTransactionManager  | Native Hibernate (without JPA)                     |
+| R2dbcTransactionManager      | Reactive R2DBC                                     |
+| KafkaTransactionManager      | Kafka transactions                                 |
+| MongoTransactionManager      | MongoDB transactions                               |
 
 #### Default Transaction Manager
 Spring Boot auto-configures the transaction manager based on what's on the classpath:

@@ -4,6 +4,7 @@ Java is a high-level, object-oriented programming language designed to let devel
 
 ::: details Java Ecosystem
 <YouTubeEmbed video-id="KBkHNI_nRLY" /><br/>
+<MyYoutubeComponent video-id="Rk7RP01AhO0" title="Java Is Not Just a Language (The Entire Ecosystem Explained)"/><br/>
 :::
 
 - [OOP and OOD](/interview/lld/oop) :arrow_upper_right:

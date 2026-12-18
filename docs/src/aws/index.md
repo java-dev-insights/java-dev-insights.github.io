@@ -7,6 +7,9 @@
 
 <YouTubeEmbed video-id="GZ8nnWdS8zM" /><br/>
 
+<MyYoutubeComponent video-id="9ZLCC1WPciE" title="AWS IAM Full Course in One Shot | Users, Roles, Policies & GitHub OIDC (Hands-On)"/><br/>
+
+<MyYoutubeComponent video-id="EUsqPIFfRy0" title="AWS Solutions Architect Associate Full Course (2026)"/><br/>
 
 ## Shared Responsibility Model
 

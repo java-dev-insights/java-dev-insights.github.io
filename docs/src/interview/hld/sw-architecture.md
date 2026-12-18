@@ -6,6 +6,8 @@
 - [APIGW - Gloo Gateway Failover](https://docs.solo.io/gloo-edge/main/guides/gloo_federation/service_failover/){target="_blank"}
   - [Istio Virtual Service](https://istio.io/latest/docs/reference/config/networking/virtual-service/){target="_blank"}
 
+<MyYoutubeComponent video-id="jGxuE1pNjoE" title="Clean vs Onion Architecture"/><br/>
+
 ## Event-Driven Architecture
 
 |Entity     |Description                                            |

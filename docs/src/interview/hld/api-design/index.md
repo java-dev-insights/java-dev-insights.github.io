@@ -14,3 +14,4 @@
 <MyYoutubeComponent video-id="bP5rHLry8O4" title="Protect Your API Like a Senior Engineer (Nginx)"/><br/>
 
 <MyYoutubeComponent video-id="7Nn7q5G11jk" title="Stop Storing JWTs in localStorage (Do This Instead)"/><br/>
+<MyYoutubeComponent video-id="7iHl71nt49o" title="How to Design APIs Like a Senior Engineer (REST, GraphQL, Auth, Security)"/><br/>

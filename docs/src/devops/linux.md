@@ -4,6 +4,8 @@ Linux is a free and open-source operating system (OS) kernel, and the term is al
   
 It's a popular alternative to operating systems like Windows or macOS, known for its flexibility, security, and open-source nature. 
 
+<MyYoutubeComponent video-id="VshaAHKLoNA" title="Linux Has 20 Folders.. Here's What Each One Does"/><br/>
+
 # Key Terms
 
 **The Kernel**: Linux, in its core, is a kernel, which is the fundamental part of an operating system. 

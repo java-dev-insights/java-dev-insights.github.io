@@ -1,5 +1,7 @@
 import { default as PATHS } from '../../paths';
 
+const EXP_STAR_STORIES = PATHS.EXP + "star/";
+
 const SIDEBAR_EXP = [
       { text: 'Overview', link: PATHS.EXP },
       {
@@ -20,8 +22,7 @@ const SIDEBAR_EXP = [
       {
         text: 'User Stories',
         items: [
-          { text: 'Fraud', link: PATHS.EXP+'examples/markdown-examples' },
-          { text: 'Runtime API Examples', link: PATHS.EXP+'examples/api-examples' },
+          { text: 'Fraud', link: EXP_STAR_STORIES+'cd-failover' },
         ]
       },
     ]

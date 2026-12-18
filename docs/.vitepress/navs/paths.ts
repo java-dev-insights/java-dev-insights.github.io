@@ -10,6 +10,7 @@ const enum PATH_ENUMS {
     BACKEND_INDEX = "/backend/",
     BACKEND_JAVA = BACKEND_INDEX + "java/",
     BACKEND_SPRING = BACKEND_INDEX + "spring/",
+    BACKEND_HIBERNATE = BACKEND_INDEX + "hibernate/",
     // Interview
     INTERVIEW_INDEX = "/interview/",
     INTERVIEW_CODING = INTERVIEW_INDEX + "coding/",
